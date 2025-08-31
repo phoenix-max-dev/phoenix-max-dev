@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hello, World!
 
-<!--
-**phoenix-max-dev/phoenix-max-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm phoenix max, a little kid just getting started with GitHub.
 
-Here are some ideas to get you started:
+This is my **first step** into the world of open source and development.  
+I'm currently learning **Python and Javascript**, and I'm excited to build cool things as I grow.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌱 A little about me
+
+- 🌍 From: Libya
+- 🎯 Learning: Git, python, Javascript
+- 🤝 Looking to: Explore, learn, and connect
+- 📫 Email me at: khattabncodes@gmail.com
+
+---
+
+## 📊 My Stats
+
+![My stats](https://github-readme-stats.vercel.app/api?username=phoenix-max-dev&show_icons=true&theme=default)
+
+---
+
+Thanks for stopping by! 🚀
